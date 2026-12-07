@@ -1,0 +1,1 @@
+# Penerapan-MLP-Dalam-Memprediksi-Permintaan-Stok-Barang-Untuk-Optimasi-Persediaan-Produk-
